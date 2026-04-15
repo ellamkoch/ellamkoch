@@ -40,7 +40,6 @@ Deployment: AWS (S3, CloudFront, API Gateway, Lambda), Netlify, Render
 - Building full-stack applications  
 - Improving workflow-driven systems  
 - Exploring roles that combine technical and operational problem-solving
-- 
 
 ## Contact
 
