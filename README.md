@@ -28,12 +28,12 @@ This combination of industry knowledge, SaaS experience, and development work sh
 
 ## Tech stack
 
-Frontend: React, JavaScript, HTML, CSS/SCSS, Tailwind CSS, Bootstrap, shadcn/ui
-Backend: Node.js, Express, REST APIs  
-Database: PostgreSQL, SQLite, Prisma, Supabase  
-Testing: Vitest, Jest, Cypress  
-Tools: Git, GitHub, Postman, Vite, AI-assisted development (GitHub Copilot, ChatGPT)
-Deployment: AWS (S3, CloudFront, API Gateway, Lambda), Netlify, Render  
+Languages: JavaScript, TypeScript, HTML5, CSS3, SCSS
+Frontend Development: React, React Router, Vite, Tailwind CSS, Bootstrap, shadcn/ui, Responsive Design, Component Architecture
+Backend & Data: Node.js, Express, Supabase, Prisma, PostgreSQL, SQLite, REST APIs, JWT Authentication
+Testing: Vitest, Jest, Cypress 
+Tools & Platforms: Git, GitHub, VS Code, Postman, Netlify, Render, AWS (S3, CloudFront, API Gateway, Lambda), AI-assisted development and workflow optimization tools
+Business Systems & Workflow: Salesforce, HubSpot, ClickUp, Excel, Word, Google Sheets, Goole Docs, PowerPoint
 
 ## Current focus
 
